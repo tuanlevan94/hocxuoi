@@ -1,0 +1,218 @@
+[
+    {
+        "id": 1,
+        "hanzi": "nerd",
+        "pinyin": "\/nɜːrd\/",
+        "meaning": "mọt sách, người rất chăm học (thân mật)"
+    },
+    {
+        "id": 2,
+        "hanzi": "it's been a while",
+        "pinyin": "\/ɪts bɪn ə waɪl\/",
+        "meaning": "đã lâu rồi (kể từ khi…)"
+    },
+    {
+        "id": 3,
+        "hanzi": "test scores",
+        "pinyin": "\/test skɔːrz\/",
+        "meaning": "điểm thi, kết quả bài kiểm tra"
+    },
+    {
+        "id": 4,
+        "hanzi": "get worse",
+        "pinyin": "\/ɡet wɜːrs\/",
+        "meaning": "trở nên tệ hơn"
+    },
+    {
+        "id": 5,
+        "hanzi": "15-year-olds",
+        "pinyin": "\/fɪfˈtiːn jɪr oʊldz\/",
+        "meaning": "những người 15 tuổi"
+    },
+    {
+        "id": 6,
+        "hanzi": "speaking of…",
+        "pinyin": "\/ˈspiːkɪŋ əv\/",
+        "meaning": "nhân nói về…, nhắc tới…"
+    },
+    {
+        "id": 7,
+        "hanzi": "assessment",
+        "pinyin": "\/əˈsesmənt\/",
+        "meaning": "bài đánh giá, sự đánh giá"
+    },
+    {
+        "id": 8,
+        "hanzi": "confident",
+        "pinyin": "\/ˈkɑːnfɪdənt\/",
+        "meaning": "tự tin, chắc chắn"
+    },
+    {
+        "id": 9,
+        "hanzi": "fail",
+        "pinyin": "\/feɪl\/",
+        "meaning": "trượt, thất bại"
+    },
+    {
+        "id": 10,
+        "hanzi": "go with (sth)",
+        "pinyin": "\/ɡoʊ wɪð\/",
+        "meaning": "chọn (phương án nào đó)"
+    },
+    {
+        "id": 11,
+        "hanzi": "average",
+        "pinyin": "\/ˈævərɪdʒ\/",
+        "meaning": "trung bình"
+    },
+    {
+        "id": 12,
+        "hanzi": "factor",
+        "pinyin": "\/ˈfæktər\/",
+        "meaning": "yếu tố"
+    },
+    {
+        "id": 13,
+        "hanzi": "point to",
+        "pinyin": "\/pɔɪnt tuː\/",
+        "meaning": "chỉ ra (là nguyên nhân)"
+    },
+    {
+        "id": 14,
+        "hanzi": "disruption",
+        "pinyin": "\/dɪsˈrʌpʃən\/",
+        "meaning": "sự gián đoạn, xáo trộn"
+    },
+    {
+        "id": 15,
+        "hanzi": "school closures",
+        "pinyin": "\/skuːl ˈkloʊʒərz\/",
+        "meaning": "việc đóng cửa trường học"
+    },
+    {
+        "id": 16,
+        "hanzi": "impact (v)",
+        "pinyin": "\/ɪmˈpækt\/",
+        "meaning": "tác động, ảnh hưởng đến"
+    },
+    {
+        "id": 17,
+        "hanzi": "the theory is that…",
+        "pinyin": "\/ðə ˈθɪri ɪz ðæt\/",
+        "meaning": "giả thuyết là…"
+    },
+    {
+        "id": 18,
+        "hanzi": "replace A with B",
+        "pinyin": "\/rɪˈpleɪs\/",
+        "meaning": "thay A bằng B"
+    },
+    {
+        "id": 19,
+        "hanzi": "directly affect",
+        "pinyin": "\/dəˈrektli əˈfekt\/",
+        "meaning": "ảnh hưởng trực tiếp"
+    },
+    {
+        "id": 20,
+        "hanzi": "the elephant in the room",
+        "pinyin": "\/ði ˈelɪfənt ɪn ðə ruːm\/",
+        "meaning": "vấn đề hiển nhiên ai cũng thấy nhưng không ai nói ra"
+    },
+    {
+        "id": 21,
+        "hanzi": "decline",
+        "pinyin": "\/dɪˈklaɪn\/",
+        "meaning": "sự sụt giảm; giảm"
+    },
+    {
+        "id": 22,
+        "hanzi": "deteriorate",
+        "pinyin": "\/dɪˈtɪriəreɪt\/",
+        "meaning": "xấu đi, suy giảm"
+    },
+    {
+        "id": 23,
+        "hanzi": "steep drop",
+        "pinyin": "\/stiːp drɑːp\/",
+        "meaning": "sự sụt giảm mạnh"
+    },
+    {
+        "id": 24,
+        "hanzi": "in particular",
+        "pinyin": "\/ɪn pərˈtɪkjələr\/",
+        "meaning": "đặc biệt là"
+    },
+    {
+        "id": 25,
+        "hanzi": "be behind (sth)",
+        "pinyin": "\/bi bɪˈhaɪnd\/",
+        "meaning": "là nguyên nhân đằng sau"
+    },
+    {
+        "id": 26,
+        "hanzi": "evidence",
+        "pinyin": "\/ˈevɪdəns\/",
+        "meaning": "bằng chứng"
+    },
+    {
+        "id": 27,
+        "hanzi": "suggest",
+        "pinyin": "\/səɡˈdʒest\/",
+        "meaning": "cho thấy; gợi ý"
+    },
+    {
+        "id": 28,
+        "hanzi": "aren't",
+        "pinyin": "\/ɑːrnt\/",
+        "meaning": "không phải là (are not) – nghe kỹ, sai là ngược nghĩa!"
+    },
+    {
+        "id": 29,
+        "hanzi": "content creator",
+        "pinyin": "\/ˈkɑːntent kriˈeɪtər\/",
+        "meaning": "người sáng tạo nội dung"
+    },
+    {
+        "id": 30,
+        "hanzi": "blanket ban",
+        "pinyin": "\/ˈblæŋkɪt bæn\/",
+        "meaning": "lệnh cấm toàn diện, không ngoại lệ"
+    },
+    {
+        "id": 31,
+        "hanzi": "scroll",
+        "pinyin": "\/skroʊl\/",
+        "meaning": "lướt (điện thoại\/mạng) vô định"
+    },
+    {
+        "id": 32,
+        "hanzi": "point out",
+        "pinyin": "\/pɔɪnt aʊt\/",
+        "meaning": "chỉ ra, lưu ý rằng"
+    },
+    {
+        "id": 33,
+        "hanzi": "reveal",
+        "pinyin": "\/rɪˈviːl\/",
+        "meaning": "tiết lộ, công bố"
+    },
+    {
+        "id": 34,
+        "hanzi": "recap",
+        "pinyin": "\/ˈriːkæp\/",
+        "meaning": "tóm tắt lại"
+    },
+    {
+        "id": 35,
+        "hanzi": "It's complicated.",
+        "pinyin": "\/ɪts ˈkɑːmplɪkeɪtɪd\/",
+        "meaning": "phức tạp lắm, không đơn giản"
+    },
+    {
+        "id": 36,
+        "hanzi": "Can you explain a bit more?",
+        "pinyin": "\/kən juː ɪkˈspleɪn ə bɪt mɔːr\/",
+        "meaning": "Anh\/chị giải thích thêm chút được không?"
+    }
+]
