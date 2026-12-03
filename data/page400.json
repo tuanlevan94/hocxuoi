@@ -214,5 +214,215 @@
         "hanzi": "Can you explain a bit more?",
         "pinyin": "\/kən juː ɪkˈspleɪn ə bɪt mɔːr\/",
         "meaning": "Anh\/chị giải thích thêm chút được không?"
+    },
+    {
+        "id": 37,
+        "hanzi": "ghost (sb) \/ ghosting",
+        "pinyin": "\/ɡoʊst\/ · \/ˈɡoʊstɪŋ\/",
+        "meaning": "lặng lẽ cắt liên lạc, phớt lờ ai đó không giải thích"
+    },
+    {
+        "id": 38,
+        "hanzi": "feel exposed",
+        "pinyin": "\/fiːl ɪkˈspoʊzd\/",
+        "meaning": "cảm thấy bị phơi bày, không được bảo vệ, dễ tổn thương"
+    },
+    {
+        "id": 39,
+        "hanzi": "put (sth) down to",
+        "pinyin": "\/pʊt daʊn tuː\/",
+        "meaning": "cho rằng (điều gì) là do…"
+    },
+    {
+        "id": 40,
+        "hanzi": "stick with (you)",
+        "pinyin": "\/stɪk wɪð\/",
+        "meaning": "(kỷ niệm, cảm xúc) đọng lại, nhớ mãi"
+    },
+    {
+        "id": 41,
+        "hanzi": "lash out (at sb)",
+        "pinyin": "\/læʃ aʊt æt\/",
+        "meaning": "nổi nóng, phản ứng gay gắt (lời nói hoặc hành động)"
+    },
+    {
+        "id": 42,
+        "hanzi": "put yourself in sb's path",
+        "pinyin": "\/pʊt jərˈself ɪn … pæθ\/",
+        "meaning": "tự đặt mình vào thế đối đầu với ai"
+    },
+    {
+        "id": 43,
+        "hanzi": "confront (sb)",
+        "pinyin": "\/kənˈfrʌnt\/",
+        "meaning": "đối mặt, đối chất trực tiếp"
+    },
+    {
+        "id": 44,
+        "hanzi": "accidentally",
+        "pinyin": "\/ˌæksɪˈdentəli\/",
+        "meaning": "vô tình"
+    },
+    {
+        "id": 45,
+        "hanzi": "deliberately",
+        "pinyin": "\/dɪˈlɪbərətli\/",
+        "meaning": "cố ý"
+    },
+    {
+        "id": 46,
+        "hanzi": "loads of times",
+        "pinyin": "\/loʊdz əv taɪmz\/",
+        "meaning": "rất nhiều lần (thân mật)"
+    },
+    {
+        "id": 47,
+        "hanzi": "I might have (done)",
+        "pinyin": "\/aɪ ˈmaɪt əv\/",
+        "meaning": "có lẽ tôi đã (làm)… — nói nhanh nghe như \"might of\""
+    },
+    {
+        "id": 48,
+        "hanzi": "stop replying",
+        "pinyin": "\/stɑːp rɪˈplaɪɪŋ\/",
+        "meaning": "không trả lời nữa"
+    },
+    {
+        "id": 49,
+        "hanzi": "particularly common",
+        "pinyin": "\/pərˈtɪkjələrli ˈkɑːmən\/",
+        "meaning": "đặc biệt phổ biến"
+    },
+    {
+        "id": 50,
+        "hanzi": "according to a survey",
+        "pinyin": "\/əˈkɔːrdɪŋ tuː ə ˈsɜːrveɪ\/",
+        "meaning": "theo một khảo sát"
+    },
+    {
+        "id": 51,
+        "hanzi": "find out",
+        "pinyin": "\/faɪnd aʊt\/",
+        "meaning": "tìm ra, biết được"
+    },
+    {
+        "id": 52,
+        "hanzi": "settle into",
+        "pinyin": "\/ˈsetl ˈɪntuː\/",
+        "meaning": "ổn định, quen dần (nơi mới, việc mới)"
+    },
+    {
+        "id": 53,
+        "hanzi": "horrendous",
+        "pinyin": "\/hɔːˈrendəs\/",
+        "meaning": "kinh khủng, tồi tệ"
+    },
+    {
+        "id": 54,
+        "hanzi": "a bit rubbish",
+        "pinyin": "\/ə bɪt ˈrʌbɪʃ\/",
+        "meaning": "hơi tệ, không ra gì (giọng Anh)"
+    },
+    {
+        "id": 55,
+        "hanzi": "uncertain \/ uncertainty",
+        "pinyin": "\/ʌnˈsɜːrtn\/ · \/ʌnˈsɜːrtnti\/",
+        "meaning": "không chắc chắn \/ sự không chắc chắn"
+    },
+    {
+        "id": 56,
+        "hanzi": "argument or disagreement",
+        "pinyin": "\/ˈɑːrɡjumənt ɔːr ˌdɪsəˈɡriːmənt\/",
+        "meaning": "tranh cãi hoặc bất đồng"
+    },
+    {
+        "id": 57,
+        "hanzi": "get a response",
+        "pinyin": "\/ɡet ə rɪˈspɑːns\/",
+        "meaning": "nhận được phản hồi"
+    },
+    {
+        "id": 58,
+        "hanzi": "not sure whether…",
+        "pinyin": "\/nɑːt ʃʊr ˈweðər\/",
+        "meaning": "không chắc liệu… (aren't sure whether)"
+    },
+    {
+        "id": 59,
+        "hanzi": "even though",
+        "pinyin": "\/ˈiːvn ðoʊ\/",
+        "meaning": "mặc dù"
+    },
+    {
+        "id": 60,
+        "hanzi": "seen as acceptable",
+        "pinyin": "\/siːn æz əkˈseptəbl\/",
+        "meaning": "được xem là chấp nhận được"
+    },
+    {
+        "id": 61,
+        "hanzi": "avoid conflict",
+        "pinyin": "\/əˈvɔɪd ˈkɑːnflɪkt\/",
+        "meaning": "tránh xung đột"
+    },
+    {
+        "id": 62,
+        "hanzi": "an easier option \/ the safer option",
+        "pinyin": "\/ˈiːziər · ˈseɪfər ˈɑːpʃən\/",
+        "meaning": "phương án dễ hơn \/ an toàn hơn"
+    },
+    {
+        "id": 63,
+        "hanzi": "be concerned about",
+        "pinyin": "\/bi kənˈsɜːrnd əˈbaʊt\/",
+        "meaning": "lo ngại về"
+    },
+    {
+        "id": 64,
+        "hanzi": "keep (your) distance",
+        "pinyin": "\/kiːp ˈdɪstəns\/",
+        "meaning": "giữ khoảng cách"
+    },
+    {
+        "id": 65,
+        "hanzi": "rejection \/ be rejected",
+        "pinyin": "\/rɪˈdʒekʃən\/ · \/bi rɪˈdʒektɪd\/",
+        "meaning": "sự từ chối \/ bị từ chối"
+    },
+    {
+        "id": 66,
+        "hanzi": "recover from",
+        "pinyin": "\/rɪˈkʌvər frəm\/",
+        "meaning": "hồi phục sau…"
+    },
+    {
+        "id": 67,
+        "hanzi": "linger",
+        "pinyin": "\/ˈlɪŋɡər\/",
+        "meaning": "kéo dài, còn vương lại"
+    },
+    {
+        "id": 68,
+        "hanzi": "in the long term",
+        "pinyin": "\/ɪn ðə lɔːŋ tɜːrm\/",
+        "meaning": "về lâu dài"
+    },
+    {
+        "id": 69,
+        "hanzi": "I can see why…",
+        "pinyin": "\/aɪ kən siː waɪ\/",
+        "meaning": "tôi hiểu vì sao… (mẫu câu họp)"
+    },
+    {
+        "id": 70,
+        "hanzi": "That's not what it means. \/ That's not what I meant.",
+        "pinyin": "\/ðæts nɑːt wʌt ɪt miːnz\/",
+        "meaning": "ý không phải vậy (đính chính khi họp)"
+    },
+    {
+        "id": 71,
+        "hanzi": "I think it's time we…",
+        "pinyin": "\/aɪ θɪŋk ɪts taɪm wi\/",
+        "meaning": "tôi nghĩ đến lúc chúng ta… (chuyển ý khi họp)"
     }
 ]

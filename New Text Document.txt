@@ -4,7 +4,7 @@ SELECT
   Pinyin  AS [pinyin],
   Meaning AS [meaning],
   Example AS [example]
-FROM page23
+FROM page400
 ORDER BY Id
 FOR JSON PATH;
 
